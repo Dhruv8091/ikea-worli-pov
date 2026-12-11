@@ -6,4 +6,4 @@ A first-person 3D walk through IKEA Worli for our Principles of Management proje
 
 Controls: → / Space next stop · ← back · T try the product · H hide/show card · drag to look · F fullscreen.
 
-Photo credits are on the last screen (our own visit photos + Wikimedia Commons images under their stated licences).
+All photos are our own, taken at IKEA Worli on 29 Nov and 1 Dec 2026.
